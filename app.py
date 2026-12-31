@@ -249,6 +249,6 @@ def delete_loan(loan_id):
     flash("Loan removed.", "success")
     return redirect(url_for("loans"))
 
+init_db()
 if __name__ == "__main__":
-    init_db()
     app.run(debug=True)
